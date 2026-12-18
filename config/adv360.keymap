@@ -66,6 +66,18 @@
     macros {
     };
 
+    combos {
+        compatible = "zmk,combos";
+
+        // D + K within 50 ms sends F12, on the base layer only.
+        combo_tuna {
+            timeout-ms = <50>;
+            key-positions = <31 42>;
+            bindings = <&kp F12>;
+            layers = <0>;
+        };
+    };
+
     keymap {
         compatible = "zmk,keymap";
 
